@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahamed-multhazim-a-8a607b23b/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-multo.dev-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://multo.dev)
 [![Company](https://img.shields.io/badge/Company-vmakitec.tech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vmakitec.tech)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-15803D?style=for-the-badge)
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-15803D?style=for-the-badge)](https://www.multo.dev/#contact)
 
 </div>
 
