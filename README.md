@@ -5,7 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0891B2&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;PHP+%7C+Laravel+%7C+Java+%7C+Python;AI+%26+Data+Science;From+Code+to+Impact" alt="Full-Stack Development, PHP, Laravel, Java, Python, AI and Data Science"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahamed-multhazim-a-8a607b23b/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/multhazim1765/Multo-Portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-multo.dev-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://multo.dev)
+[![Company](https://img.shields.io/badge/Company-vmakitec.tech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vmakitec.tech)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-15803D?style=for-the-badge)
 
 </div>
@@ -16,7 +17,7 @@ Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muh
 
 - **Development:** PHP, Laravel, Java, Spring Boot, React and Flutter
 - **Interests:** AI/ML, data analytics, backend engineering and automation
-- **Collaboration:** VMAKITEC Services and Tech Solutions
+- **Collaboration:** [VMAKITEC Services and Tech Solutions](https://vmakitec.tech)
 - **Career:** Open to software development internships and entry-level opportunities
 
 ## 🏢 Company & institutional projects
@@ -91,6 +92,6 @@ IBM Hackathon participant · Class Representative · Student Ambassador · Event
 
 Open to collaboration on software engineering, AI-powered applications and digital solutions.
 
-[Let's connect on LinkedIn](https://www.linkedin.com/in/ahamed-multhazim-a-8a607b23b/)
+[Personal Portfolio](https://multo.dev) · [Company Website](https://vmakitec.tech) · [LinkedIn](https://www.linkedin.com/in/ahamed-multhazim-a-8a607b23b/)
 
 </div>
