@@ -7,7 +7,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahamed-multhazim-a-8a607b23b/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-multo.dev-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://multo.dev)
 [![Company](https://img.shields.io/badge/Company-vmakitec.tech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vmakitec.tech)
-[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-15803D?style=for-the-badge)](https://www.multo.dev/#contact)
+</div>
+
+<div align="center">
+
+[<img src="./assets/hire-me.svg" width="300" alt="Open to Work — Contact me"/>](https://www.multo.dev/#contact)
 
 </div>
 
@@ -18,6 +22,8 @@
 </div>
 
 ## 👨‍💻 About me
+
+<img src="./assets/developer-terminal.svg" width="100%" alt="Animated developer terminal introducing my skills and availability"/>
 
 Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muhammed Salegh College of Engineering, Chennai (Class of 2027). I enjoy building full-stack web applications, mobile solutions and data-driven software that solve practical problems.
 
@@ -64,6 +70,8 @@ Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muh
 </details>
 
 ## ⚡ Technology stack
+
+<img src="./assets/tech-pipeline.svg" width="100%" alt="Animated development workflow: design, build, test, deploy"/>
 
 <div align="center">
 
@@ -125,5 +133,7 @@ IBM Hackathon participant · Class Representative · Student Ambassador · Event
 Open to collaboration on software engineering, AI-powered applications and digital solutions.
 
 [Personal Portfolio](https://multo.dev) · [Company Website](https://vmakitec.tech) · [LinkedIn](https://www.linkedin.com/in/ahamed-multhazim-a-8a607b23b/)
+
+[<img src="./assets/footer-wave.svg" width="100%" alt="Let's build something meaningful — contact me"/>](https://www.multo.dev/#contact)
 
 </div>
