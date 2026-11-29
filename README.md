@@ -11,6 +11,12 @@
 
 </div>
 
+<div align="center">
+
+[About me](#-about-me) · [Projects](#-featured-projects) · [Skills](#-technology-stack) · [Activity](#-github-activity) · [Contact](#-lets-connect)
+
+</div>
+
 ## 👨‍💻 About me
 
 Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muhammed Salegh College of Engineering, Chennai (Class of 2027). I enjoy building full-stack web applications, mobile solutions and data-driven software that solve practical problems.
@@ -20,6 +26,18 @@ Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muh
 - **Collaboration:** [VMAKITEC Services and Tech Solutions](https://vmakitec.tech)
 - **Career:** Open to software development internships and entry-level opportunities
 
+## 🚀 Featured projects
+
+<div align="center">
+
+[<img src="./assets/project-interview-management-hub-cube.svg" width="47%" alt="CUBE IITM — Interview Management"/>](https://github.com/multhazim1765/interview-management-hub-CUBE-)
+[<img src="./assets/project-claim-flow.svg" width="47%" alt="ClaimFlow — Healthcare RCM"/>](https://github.com/multhazim1765/claim-flow)
+
+[<img src="./assets/project-billing_app.svg" width="47%" alt="MultoBill — Offline-first POS"/>](https://github.com/multhazim1765/billing_app)
+[<img src="./assets/project-vmakitec-web.svg" width="47%" alt="VMAKITEC — Digital Services"/>](https://github.com/multhazim1765/VMAKITEC-WEB)
+
+</div>
+
 ## 🏢 Company & institutional projects
 
 | Project | Focus |
@@ -28,7 +46,10 @@ Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muh
 | [**CUBE IITM — Interview Management System**](https://github.com/multhazim1765/interview-management-hub-CUBE-) | Recruitment workflows, panel scheduling, scoring and analytics · React, TypeScript, Tailwind CSS |
 | [**CUBE Website**](https://github.com/farook786-tech/cube-website-) | Collaborative institutional website development |
 
-## 🚀 Selected projects
+## 📂 More project details
+
+<details>
+<summary><b>Explore the complete project portfolio</b></summary>
 
 | Project | What it does | Technology |
 |---|---|---|
@@ -39,6 +60,8 @@ Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muh
 | **Employee Predictive Analysis** | Predictive modeling and data visualization | Python, Power BI, WEKA |
 | **Water Management** | Water management technology project | — |
 | [**Multo Portfolio**](https://github.com/multhazim1765/Multo-Portfolio) | Engineering portfolio and digital services showcase | React, TypeScript, Vite |
+
+</details>
 
 ## ⚡ Technology stack
 
@@ -71,7 +94,14 @@ Final-year B.Tech student in Artificial Intelligence & Data Science at Aalim Muh
 
 ## 🏆 Leadership & activities
 
+<details>
+<summary><b>View leadership and extracurricular experience</b></summary>
+
+
+
 IBM Hackathon participant · Class Representative · Student Ambassador · Event and Cultural Fest Coordinator · Technical events and team collaboration
+
+</details>
 
 ## 📊 GitHub activity
 
@@ -85,6 +115,8 @@ IBM Hackathon participant · Class Representative · Student Ambassador · Event
 </div>
 
 ---
+
+## 🤝 Let's connect
 
 <div align="center">
 
