@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=220&section=header&text=Ahamed%20Multhazim%20A.&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Data%20Science&descAlignY=60&descSize=17" alt="Ahamed Multhazim A. — Full-Stack Developer | AI & Data Science"/>
+<img src="./assets/banner.svg" width="100%" alt="Ahamed Multhazim A. — Full-Stack Developer | AI & Data Science"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0891B2&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;PHP+%7C+Laravel+%7C+Java+%7C+Python;AI+%26+Data+Science;From+Code+to+Impact" alt="Full-Stack Development, PHP, Laravel, Java, Python, AI and Data Science"/>
 
